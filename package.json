@@ -1,17 +1,31 @@
 {
   "name": "api",
   "version": "1.0.0",
-  "description": "3000",
+  "description": "Optimized JSON Server API with performance enhancements",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "start:prod": "NODE_ENV=production node server.js",
+    "dev": "nodemon server.js",
+    "analyze": "node --trace-warnings server.js"
   },
   "keywords": [
-    " REST API"
+    "REST API",
+    "JSON Server",
+    "Performance Optimized"
   ],
   "author": "Jesper Orb",
   "license": "ISC",
   "dependencies": {
-    "json-server": "^0.17.0"
+    "json-server": "^0.17.0",
+    "compression": "^1.7.4",
+    "express-rate-limit": "^7.1.5",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
   }
 }
