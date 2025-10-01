@@ -1,5 +1,4 @@
 {
-
   "admin": [
     { "id": 1, "username": "admin", "password": "admin" }
   ],
@@ -31,9 +30,7 @@
       "password": "hashed_password_789",
       "date_registered": "2023-11-14T16:00:00.000Z"
     }
-  ]
-
-,
+  ],
   "signin": [
     { "id": 1, "username": "signin", "password": "signin" }
   ],
@@ -43,7 +40,7 @@
   "signup": [
     { "id": 1, "username": "signup", "password": "signup", "email": "xsxs" }
   ],
-   "posts": [
+  "posts": [
     {
       "id": 1,
       "user_id": 1,
@@ -108,7 +105,8 @@
       "category": "Lập trình",
       "tags": ["JavaScript", "Web Development"],
       "image": "url_hinh_anh_javascript.jpg"
-    }, {
+    },
+    {
       "id": 7,
       "user_id": 4,
       "title": "Python: Ngôn ngữ Lập trình Đa mục đích",
@@ -174,7 +172,7 @@
       "tags": ["Cybersecurity", "Information Security"],
       "image": "url_hinh_anh_cybersecurity.jpg"
     }
-   ],
+  ],
   "comments": [
     {
       "id": 1,
@@ -187,7 +185,7 @@
       "username": "john_doe",
       "replies": [
         {
-          "id" :2,
+          "id": 2,
           "comment_id": 2,
           "user_id": 2,
           "post_id": 1,
